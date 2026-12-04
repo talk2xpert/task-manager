@@ -56,6 +56,21 @@ tap.test("GET /tasks/:id with invalid id", async (t) => {
   t.end();
 });
 
+tap.test("GET /tasks?completed=true", async (t) => {
+  const response = await server.get("/tasks?completed=true");
+
+  t.equal(response.status, 200);
+  t.ok(response.body.every((task) => task.completed === true));
+  t.end();
+});
+
+tap.test("GET /tasks?completed=false", async (t) => {
+  const response = await server.get("/tasks?completed=false");
+
+  t.equal(response.status, 200);
+  t.ok(response.body.every((task) => task.completed === false));
+  t.end();
+});
 tap.test("PUT /tasks/:id", async (t) => {
   const updatedTask = {
     title: "Updated Task",
@@ -101,6 +116,6 @@ tap.test("DELETE /tasks/:id with invalid id", async (t) => {
   t.end();
 });
 
-tap.teardown(() => {
-  process.exit(0);
-});
+// tap.teardown(() => {
+//   process.exit(0);
+// });
