@@ -46,11 +46,11 @@ npm --version
 
 ### 1. Clone the repository
 
-Replace `YOUR_GITHUB_USERNAME` and `YOUR_REPOSITORY_NAME` with your GitHub username and the repository name you want to use.
+Replace `talk2xpert` and `task-manager` with your GitHub username and the repository name you want to use.
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git
-cd YOUR_REPOSITORY_NAME
+git clone https://github.com/talk2xpert/task-manager.git
+cd task-manager
 ```
 
 For example, if your GitHub username is `your-username` and your repository is `task-manager`, use:
@@ -230,7 +230,7 @@ The tests continue to use Tap and Supertest. This changes how the test file is l
 ## Project structure
 
 ```text
-YOUR_REPOSITORY_NAME/
+task-manager/
 ├── app.js                 # Express application and API routes
 ├── task.json              # Initial task data
 ├── package.json           # Project metadata, dependencies, and scripts
